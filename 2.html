@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+    <title>Gửi người thương - Giáng Sinh 2025</title>
+    <link rel="stylesheet" href="src/css/christmas.css">
+    <link rel="stylesheet" href="src/css/animate.css">
+    <style>
+        .mydiv {
+            top: 7%;
+            left: 10%; /* Chỉnh lại để tiếng Việt không bị tràn màn hình */
+            width: 85%;
+            height: 50%;
+            position: relative;
+        }
+
+        .text_content {
+            left: 5%;
+            position: relative;
+            white-space: normal;
+            margin-bottom: 5px;
+        }
+
+        .scanner {
+            --font-color: #ffb3c1; /* Màu hồng pastel */
+            --font-size: 20px;    /* Giảm nhẹ size để vừa dòng tiếng Việt */
+            --animation-duration: 3.5s;
+            --animation-iteration: 1;
+            display: inline-block;
+        }
+
+        .scanner div {
+            position: relative;
+            display: block;
+            margin: 0px calc(0.5*var(--font-size));
+            height: calc(var(--font-size) * 1.6);
+            line-height: calc(var(--font-size) * 1.6);
+            font-size: var(--font-size);
+            font-weight: bold;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(var(--font-color), var(--font-color));
+            background-size: 0% 100%;
+            background-repeat: no-repeat;
+            -webkit-animation: printing var(--animation-duration) linear forwards;
+            animation: printing var(--animation-duration) linear forwards;
+        }
+
+        /* Thứ tự xuất hiện của các dòng chữ */
+        .scanner div:nth-child(1) { animation-delay: 1s; }
+        .scanner div:nth-child(2) { animation-delay: 4s; }
+        .scanner div:nth-child(3) { animation-delay: 7s; }
+        .scanner div:nth-child(4) { animation-delay: 10s; }
+        .scanner div:nth-child(5) { animation-delay: 13s; }
+        .scanner div:nth-child(6) { animation-delay: 16s; }
+        .scanner div:nth-child(7) { animation-delay: 19s; }
+        .scanner div:nth-child(8) { animation-delay: 22s; }
+        .scanner div:nth-child(9) { animation-delay: 25s; }
+        .scanner div:nth-child(10) { animation-delay: 28s; }
+        .scanner div:nth-child(11) { animation-delay: 31s; text-align: right; margin-top: 10px; }
+
+        @-webkit-keyframes printing {
+            0% { background-size: 0% 100%; }
+            100% { background-size: 100% 100%; }
+        }
+        @keyframes printing {
+            0% { background-size: 0% 100%; }
+            100% { background-size: 100% 100%; }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="loading-mask">
+        <div class="progress">
+            <div class="progres-bar"><i class="icon-car"></i></div>
+        </div>
+        <a href="javascript:;" class="playBgMusic2 animate-notifylight" id="j-playBgMusic">Gửi cô gái của tôi</a>
+    </section>
+
+    <section class="page out">
+        <section class="content">
+            <div class="banner-panel j-banner opacity0 animated">
+                <div class="mydiv">
+                    <div class="scanner">
+                        <div>Gửi em, người con gái anh thương:</div>
+                        <div class="text_content">Giáng sinh năm nay thật đặc biệt...</div>
+                        <div class="text_content">Vì cuối cùng anh đã có em ở bên cạnh.</div>
+                        <div class="text_content">Dù đôi lúc mình không thể ở gần nhau,</div>
+                        <div class="text_content">nhưng trái tim anh vẫn luôn hướng về em.</div>
+                        <div class="text_content">Anh nguyện cùng em đi qua mùa đông giá rét,</div>
+                        <div class="text_content">để cùng nhau đón chờ nắng ấm của mùa xuân.</div>
+                        <div class="text_content">Anh đã ước với ông già Noel một điều rằng:</div>
+                        <div class="text_content">Mong cho người con gái đang đọc thư này</div>
+                        <div class="text_content">luôn bình an, hạnh phúc và mãi cười tươi.</div>
+                        <div>Yêu em thật nhiều! ❤️</div>
+                    </div>
+                </div>
+            </div>
+
+            <i class="img-tree left opacity0 transition tn j-tree-left"></i>
+            <i class="img-tree right opacity0 transition tn j-tree-right"></i>
+
+            <section class="bag-panel opacity0 animated j-bag">
+                <i class="img-gift gift1 j-gift1 opacity0 animated"></i>
+                <i class="img-gift gift2 j-gift2 opacity0 animated"></i>
+                <i class="img-gift gift3 j-gift3 opacity0 animated"></i>
+            </section>
+
+            <i class="img-stars opacity0 animated j-stars"></i>
+            <i class="content-bg opacity0 animated j-bottomBg"></i>
+        </section>
+    </section>
+
+    <audio id="bgmusci" preload="load" loop="loop">
+        <source src="All I Want For Christmas Is You.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="src/js/zepto-min.js"></script>
+    <script src="src/js/snowstorm.js"></script>
+    <script src="src/js/christmas2.js"></script>
+    <script>
+        ISPRO = false;
+    </script>
+</body>
+
+</html>
